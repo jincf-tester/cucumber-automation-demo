@@ -1,0 +1,4 @@
+"Epic","Feature","Story","FAILED","BROKEN","PASSED","SKIPPED","UNKNOWN"
+"","API testing with Cucumber and RestAssured","Verify status code for GET /users endpoint","0","0","1","0","0"
+"","API testing with Cucumber and RestAssured","Verify user details for a specific user","0","0","1","0","0"
+"","","","0","1","0","0","0"

@@ -1,0 +1,4 @@
+"Status","Start Time","Stop Time","Duration in ms","Parent Suite","Suite","Sub Suite","Test Class","Test Method","Name","Description"
+"passed","Wed Nov 12 09:26:14 CST 2025","Wed Nov 12 09:26:16 CST 2025","2076","","API testing with Cucumber and RestAssured","","Verify status code for GET /users endpoint","","Verify status code for GET /users endpoint",""
+"passed","Wed Nov 12 09:26:16 CST 2025","Wed Nov 12 09:26:17 CST 2025","639","","API testing with Cucumber and RestAssured","","Verify user details for a specific user","","Verify user details for a specific user",""
+"broken","Wed Nov 12 10:03:56 CST 2025","Wed Nov 12 10:03:56 CST 2025","2","Surefire suite","Surefire test","runners.TestRunner","runners.TestRunner","setUpClass","setUpClass",""
